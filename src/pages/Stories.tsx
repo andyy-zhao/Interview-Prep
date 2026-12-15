@@ -415,7 +415,7 @@ export function BehavioralDetail(
               ["Outcome & learnings", ["impact", "learnings"]],
               ["Notes", ["notes"]],
             ].map(([label, keys]) => (
-              <section className="story-section" key={String(label)}>
+              <section className={label === "Notes" ? "story-section story-notes" : "story-section"} key={String(label)}>
                 <div className="section-heading">
                   <h2>{label}</h2>
                   <button
@@ -475,7 +475,7 @@ export function BehavioralDetail(
               ([, key]) => !["category", "leadership_principles"].includes(key),
             )
             .map(([label, key]) => (
-              <section className="story-section" key={key}>
+              <section className={key === "notes" ? "story-section story-notes" : "story-section"} key={key}>
                 <div className="section-heading">
                   <h2>{label}</h2>
                   <button

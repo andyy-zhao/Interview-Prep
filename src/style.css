@@ -1354,6 +1354,9 @@ body:has(dialog[open]) {
   border-radius: 10px;
   padding: 24px;
 }
+.story-notes .preserve {
+  color: #000;
+}
 .story-section h2 {
   font-size: 18px;
   margin: 0 0 12px;
